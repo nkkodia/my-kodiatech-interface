@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KodiaTech - Solutions Informatiques en Côte d'Ivoire</title>
-    <link rel="icon" type="image/png" href="https://kodiatech-logo.onrender.com/favicon.ico"> 
+    <link rel="icon" type="image/png" href="https://kodiatech-logo.onrender.com/favicon.ico">
+    
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -29,6 +30,28 @@
         .nav-link:hover:after {
             width: 100%;
         }
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: -30px;
+            top: 5px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #3b82f6;
+        }
+        .timeline {
+            position: relative;
+        }
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 18px;
+            top: 0;
+            height: 100%;
+            width: 2px;
+            background: #e5e7eb;
+        }
     </style>
 </head>
 <body class="font-sans antialiased text-gray-800">
@@ -42,18 +65,20 @@
                 <a href="#services" class="nav-link font-medium">Services</a>
                 <a href="#produits" class="nav-link font-medium">Produits</a>
                 <a href="#apropos" class="nav-link font-medium">À propos</a>
+                <a href="#fondatrice" class="nav-link font-medium">Fondatrice</a>
                 <a href="#contact" class="nav-link font-medium">Contact</a>
             </nav>
             <button class="md:hidden text-blue-600" id="mobile-menu-button">
                 <i class="fas fa-bars text-2xl"></i>
             </button>
         </div>
-        
+                
         <div id="mobile-menu" class="hidden md:hidden bg-white py-4 px-4 shadow-lg">
             <a href="#accueil" class="block py-2 font-medium">Accueil</a>
             <a href="#services" class="block py-2 font-medium">Services</a>
             <a href="#produits" class="block py-2 font-medium">Produits</a>
             <a href="#apropos" class="block py-2 font-medium">À propos</a>
+            <a href="#fondatrice" class="block py-2 font-medium">Fondatrice</a>
             <a href="#contact" class="block py-2 font-medium">Contact</a>
         </div>
     </header>
@@ -81,7 +106,7 @@
                 <div class="w-20 h-1 bg-blue-600 mx-auto mb-6"></div>
                 <p class="max-w-2xl mx-auto text-lg text-gray-600">Nous offrons une gamme complète de services informatiques pour répondre à tous vos besoins technologiques.</p>
             </div>
-            
+                        
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover transition-all">
                     <div class="p-6">
@@ -92,7 +117,7 @@
                         <p class="text-gray-600">Création de solutions logicielles sur mesure adaptées à vos besoins spécifiques et au contexte local.</p>
                     </div>
                 </div>
-                
+                                
                 <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover transition-all">
                     <div class="p-6">
                         <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
@@ -102,7 +127,7 @@
                         <p class="text-gray-600">Conception de sites web modernes et d'applications mobiles performantes pour votre entreprise.</p>
                     </div>
                 </div>
-                
+                                
                 <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover transition-all">
                     <div class="p-6">
                         <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
@@ -123,7 +148,7 @@
                 <div class="w-20 h-1 bg-blue-600 mx-auto mb-6"></div>
                 <p class="max-w-2xl mx-auto text-lg text-gray-600">Découvrez nos solutions logicielles conçues spécifiquement pour le marché africain.</p>
             </div>
-            
+                        
             <div class="flex flex-col lg:flex-row items-center bg-gray-50 rounded-xl overflow-hidden shadow-lg">
                 <div class="lg:w-1/2 p-8 md:p-12">
                     <div class="flex items-center mb-4">
@@ -157,7 +182,7 @@
                     <img src="https://kodiatech-logo.onrender.com/wara-loyer-logo.png" alt="WaraLoyer - Logiciel de gestion locative" class="rounded-lg shadow-md max-w-full h-auto">
                 </div>
             </div>
-            
+                    
         </div>
     </section>
 
@@ -197,14 +222,120 @@
         </div>
     </section>
 
-    <section id="contact" class="py-20 bg-white">
+    <section id="fondatrice" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">À propos de la Fondatrice</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto text-lg text-gray-600">Découvrez l'expertise et la passion qui animent la fondatrice de KodiaTech.</p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 items-start">
+                <div class="lg:w-1/3">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2">Maryline Kouamé-Kodia</h3>
+                            <p class="text-blue-600 font-medium mb-4">Fondatrice & Développeuse Senior</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Java</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Angular</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Spring Boot</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">TypeScript</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Maintenance</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">DevOps</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Docker</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Postgres</span>
+                            </div>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-2/3">
+                    <div class="bg-white rounded-xl shadow-lg p-8">
+                        <h3 class="text-2xl font-bold mb-6">Mon Parcours Professionnel</h3>
+                        
+                        <p class="text-gray-600 mb-8">Développeuse senior avec plus de 5 ans d'expérience dans le développement d'applications d'entreprise, je me suis spécialisée dans les technologies Java et Angular. Mon expertise couvre l'ensemble du cycle de développement logiciel, de la conception à la maintenance en production.</p>
+                        
+                        <div class="mb-8">
+                            <h4 class="text-xl font-bold mb-4">Expertises Clés</h4>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center mr-4 mt-1">
+                                        <i class="fas fa-code text-blue-600"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-bold mb-1">Développement Backend</h5>
+                                        <p class="text-gray-600">Maîtrise des frameworks Java (Spring Boot, Hibernate) et conception d'API robustes.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center mr-4 mt-1">
+                                        <i class="fas fa-desktop text-blue-600"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-bold mb-1">Développement Frontend</h5>
+                                        <p class="text-gray-600">Expérience approfondie avec Angular et les bonnes pratiques de développement UI/UX.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center mr-4 mt-1">
+                                        <i class="fas fa-server text-blue-600"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-bold mb-1">Maintenance Logicielle</h5>
+                                        <p class="text-gray-600">Expertise en résolution de bugs, optimisation de performances et refactoring.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center mr-4 mt-1">
+                                        <i class="fas fa-project-diagram text-blue-600"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-bold mb-1">Gestion de Projets</h5>
+                                        <p class="text-gray-600">Expérience dans le suivi de projets complexes et coordination d'équipes.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-8">
+                            <h4 class="text-xl font-bold mb-6">Expériences Professionnelles</h4>
+                            <div class="relative timeline pl-10">
+                                <div class="relative timeline-item mb-8">
+                                    <h5 class="font-bold text-lg mb-1">Développeuse Senior Full Stack</h5>
+                                    <p class="text-blue-600 font-medium mb-2">Client Final · Depuis 2025</p>
+                                    <p class="text-gray-600">Conception et développement de services de paiement en ligne et mise en place de mécanismes de sécurité avancés.</p>
+                                </div>
+                    
+                                <div class="relative timeline-item">
+                                    <h5 class="font-bold text-lg mb-1">Développeuse Full Stack</h5>
+                                    <p class="text-blue-600 font-medium mb-2">Société de Service · 2020-2025</p>
+                                    <p class="text-gray-600">Développement d'un système de gestion de flotte et optimisation des algorithmes de routage pour réduire les coûts opérationnels.
+									Refonte du système de facturation et développement d'API pour la gestion des abonnements avec Spring Boot et microservices.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="text-xl font-bold mb-4">Pourquoi KodiaTech ?</h4>
+                            <p class="text-gray-600 mb-4">Fort de mon expérience dans divers secteurs d'activité, j'ai créé KodiaTech pour apporter des solutions technologiques adaptées aux réalités africaines, combinant qualité internationale et compréhension des besoins locaux.</p>
+                            <p class="text-gray-600">Mon engagement : mettre mon expertise au service des entreprises africaines pour les aider à réussir leur transformation numérique.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-50">
         <div class="container mx-auto px-4">
             <div class="text-center mb-16">
                 <h2 class="text-3xl font-bold mb-4">Contactez-nous</h2>
                 <div class="w-20 h-1 bg-blue-600 mx-auto mb-6"></div>
                 <p class="max-w-2xl mx-auto text-lg text-gray-600">Nous sommes à votre écoute pour discuter de vos besoins et vous proposer la meilleure solution.</p>
             </div>
-            
+                        
             <div class="flex flex-col lg:flex-row gap-12">
                 <div class="lg:w-1/2">
                     <form action="https://formspree.io/f/meozlypa" method="POST" class="space-y-6">
@@ -230,9 +361,9 @@
                         <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition-all">Envoyer le message</button>
                     </form>
                 </div>
-                
+                                
                 <div class="lg:w-1/2">
-                    <div class="bg-gray-50 p-8 rounded-xl shadow-sm h-full">
+                    <div class="bg-white p-8 rounded-xl shadow-sm h-full">
                         <h3 class="text-xl font-bold mb-6">Nos coordonnées</h3>
                         <div class="space-y-6">
                             <div class="flex items-start">
@@ -250,7 +381,7 @@
                                 </div>
                                 <div>
                                     <h4 class="font-medium">Téléphone</h4>
-                                    <p class="text-gray-600">+225 XX XX XX XX</p>
+                                    <p class="text-gray-600">+225 07 03 19 79 25</p>
                                 </div>
                             </div>
                             <div class="flex items-start">
@@ -259,7 +390,7 @@
                                 </div>
                                 <div>
                                     <h4 class="font-medium">Email</h4>
-                                    <p class="text-gray-600">contact@kodiatech.ci</p>
+                                    <p class="text-gray-600">waraloyer@gmail.com</p>
                                 </div>
                             </div>
                             <div class="flex items-start">
@@ -273,7 +404,7 @@
                                 </div>
                             </div>
                         </div>
-                        
+                                                
                         <div class="mt-8">
                             <h4 class="font-medium mb-4">Suivez-nous</h4>
                             <div class="flex space-x-4">
@@ -304,7 +435,7 @@
                     <img src="https://kodiatech-logo.onrender.com/logo_kodiatech.png" alt="Logo KodiaTech" class="h-10 mb-4">
                     <p class="text-gray-400">Solutions technologiques innovantes pour l'Afrique de l'Ouest.</p>
                 </div>
-                
+                                
                 <div>
                     <h4 class="text-lg font-bold mb-4">Liens rapides</h4>
                     <ul class="space-y-2">
@@ -312,10 +443,11 @@
                         <li><a href="#services" class="text-gray-400 hover:text-white transition-all">Services</a></li>
                         <li><a href="#produits" class="text-gray-400 hover:text-white transition-all">Produits</a></li>
                         <li><a href="#apropos" class="text-gray-400 hover:text-white transition-all">À propos</a></li>
+                        <li><a href="#fondatrice" class="text-gray-400 hover:text-white transition-all">Fondatrice</a></li>
                         <li><a href="#contact" class="text-gray-400 hover:text-white transition-all">Contact</a></li>
                     </ul>
                 </div>
-                
+                                
                 <div>
                     <h4 class="text-lg font-bold mb-4">Services</h4>
                     <ul class="space-y-2">
@@ -324,7 +456,7 @@
                         <li><a href="#" class="text-gray-400 hover:text-white transition-all">Support Tehnique</a></li>
                     </ul>
                 </div>
-                
+                                
                 <div>
                     <h4 class="text-lg font-bold mb-4">Newsletter</h4>
                     <p class="text-gray-400 mb-4">Abonnez-vous pour recevoir nos actualités et offres spéciales.</p>
@@ -336,7 +468,7 @@
                     </div>
                 </div>
             </div>
-            
+                        
             <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
                 <p class="text-gray-400 mb-4 md:mb-0">© 2025 KodiaTech SARL. Tous droits réservés.</p>
                 <div class="flex space-x-6">
@@ -358,16 +490,16 @@
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
-                
+                                
                 const targetId = this.getAttribute('href');
                 const targetElement = document.querySelector(targetId);
-                
+                                
                 if (targetElement) {
                     window.scrollTo({
                         top: targetElement.offsetTop - 80,
                         behavior: 'smooth'
                     });
-                    
+                                        
                     // Close mobile menu if open
                     const mobileMenu = document.getElementById('mobile-menu');
                     if (!mobileMenu.classList.contains('hidden')) {
